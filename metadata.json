@@ -1,22 +1,17 @@
 {
     "title": "",
     "slug": "",
-    "description": "",
+    "description": "Introduces evaluation notation - the use of a vertical line following an expression with a subscript to denote at which value the expression should be evaluated at.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths"
     ],
-    "duration": 0,
+    "duration": 2,
     "prerequisites": [
-        "",
-        ""
+        "maths-function-notation"
     ],
     "related": [
-        "",
-        ""
     ]
 }
